@@ -1,0 +1,164 @@
+body{
+    background-color: gold;
+    width: 1400px;
+    margin: 0px;
+}
+
+.navegacao{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+
+    .selecao{
+    color: green;
+    font-weight: bold;
+    margin-right: 30px;
+    }
+
+    a:hover{
+    color:gold;
+    }
+
+}
+
+
+
+.botoes{
+    width: 500px;
+    height: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 20px;
+    margin-left: 300px;
+    list-style-type: none;
+
+
+    a{
+        text-decoration: none;
+        background-color: black;
+        color: white;
+        padding: 15px 20px;
+        border-radius: 10px;
+    }
+        a:hover{
+        border: 2px solid black;
+        color:black;
+        background-color: white;
+        }
+
+}
+
+.conteudo-principal{
+    background-color: black;
+    color:goldenrod;
+    display:flex;
+    align-items: center;
+    padding: 0px 15px;
+
+}
+
+.destaque_1{
+    width: 1400px;
+    background-color: black;
+    display:flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 60px 0px
+}
+
+.destaque_2{
+    font-weight: bold;
+    flex-direction: column;
+    display:flex;
+    justify-content: center;
+    margin-left: 40px;
+}
+
+.conteudo_do_meio{
+    background-color: white;
+    padding: 20px;
+
+}
+
+.artigo_1{
+    display: flex;
+}
+
+.botoes_2{
+    display: flex;
+    justify-content: space-evenly;
+
+    a{
+        color: purple;
+        font-weight: bold;
+        border: 3px solid black;
+        border-radius: 10px;
+        padding: 10px 20px;
+        text-decoration: none;
+    }
+
+    a:hover{
+        color:white;
+        background-color: black;
+    }
+}
+
+.conteudo_de_baixo{
+    width: 800px;
+    display:flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.artigo_2{
+    width: 300px;
+
+}
+
+.artigo_3{
+    width: 300px;
+
+}
+
+.conteudo_da_direita{
+    background-color: white;
+    padding: 10px;
+
+}
+
+.texto_aside{
+    display: flex;
+}
+
+.botao_3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    a{
+        background-color: green;
+        color:white;
+        text-decoration: none;
+        padding: 15px 180px;
+        border-radius: 20px;
+    }
+
+    a:hover{
+        color:black;
+        background-color: goldenrod;
+    }
+}
+
+.pai_de_todos{
+    display: flex;
+}
+
+.direitos_autorais{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
